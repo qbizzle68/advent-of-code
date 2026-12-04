@@ -27,7 +27,7 @@ def main(program: str) -> int:
 
 if __name__ == '__main__':
     if len(sys.argv) != 2:
-        print(f'syntax: {sys.argv[1]} INPUT_PATH')
+        print(f'syntax: {sys.argv[0]} INPUT_PATH')
         exit(1)
     input_path = sys.argv[1]
 
